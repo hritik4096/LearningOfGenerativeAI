@@ -1,0 +1,207 @@
+what is llm ? 
+
+=> LLM-> Large Language Model
+
+Large-> it is trained on a huge amount of text data 
+        (Books,Websites,Wikipedia,Articles,code,conversations,etc)
+
+
+Language-> it understands and generates human Language
+           like English,Hindi,Spanish... even promgramming languages like python,java,javascript ....
+
+Model-> it is a deep learning system (a neural network) that learns patterns from data
+
+
+When you type : 
+ 
+"what is python?"
+
+the llm doesn't :- search google,think like human,understand meaning like we doesn
+
+instead it: loooks at patterns it learned, predicts the next most likely word, keeps predicting word by word
+
+
+Some Popular LLMs
+-> GPT Models
+-> Gemini Models
+-> LLaMa
+-> Claude
+-> Grok
+-> Mistral.. etc.
+
+You might have seen or heard about these large models. in Generative ai, we don't build them from scratch 
+we learn how to use these pre-built LLMs effectively.
+
+  -> but when we use these models or providers we can see that there will be different sytax for every llm model right so 
+
+
+  if every provider has different sdk, different syntax ,different response format..
+  then how do we build ai applications?
+
+  => so here the Solution is LANGCHAIN.
+   
+
+   ******LANGCHAIN**********
+
+  =>  in Langchain mainly 6 type of Components
+
+   -> Models
+   -> Prompts
+   -> Chains
+   -> Memory
+   -> Indexes
+   -> Agents
+
+Models => In Practical Generative Ai,There are Mainly 3 important types of Models:
+_______ 
+
+  1. Chat/Language Models
+     -> Generate text
+     -> Answer Questions
+     -> Write code
+     -> Summarize Content
+
+  2. Embedding Models 
+     -> Convert Text into Numbers(Vectors)
+     -> Used in Search and RAG
+     -> Help find Similar Content
+
+  3. Multimodal Models
+     -> Work with more than just text
+     -> can process images, audio,or files
+
+
+
+Prompts=> A prompt is the instruction we give to a language model.
+________      
+      it tells the model "
+         -> what to do
+         -> How to respond
+         -> what format to use
+
+  without prompts, the model has no direction.
+
+-> LLms are powerful but they are not mind readers.
+   The quality of output depends on : 
+      How clearly we instruct them.
+      Better Prompt -> Better output
+
+  
+  *********Types of Prompts:--
+
+ 1. Simple Prompt: Just a direct instruction
+            ex:- Explain what is Machine Learning.
+                 Basic.Straightforward
+
+ 2. System + User Prompt: Modern chat models use roles:
+
+-> System sets behaviour
+-> User Asks Questions
+
+  ex:- System:
+       You are a helpful Ai Teacher.
+       User:
+       Explain LLms in Simple terms system controls tone and style
+
+
+3. Prompt Templates
+-> Instead of writting prompts manually every time,we create reusable templates.
+  ex :- Explain {topic} in simple terms.
+
+      now you can replace {topic}
+      dynamically.
+      this is useful in applications.
+
+
+4. Structured Prompts 
+-> used when we want:
+   .Json output
+   .Bullet points
+   .fixed format
+
+  ex:- Respond in Json format with keys: definiton,example this makes output machine readable.
+
+    
+Chains :- A Chain is a sequence of steps connected together.
+_______
+   instead of : 
+   one prompt -> one response
+   
+   we create :
+   step1->step2->step3->final output
+
+ -> Real Ai Applications are not one-step.
+    example:
+    USER Asks:
+    Summarize this article and translate it into Hindi.
+    what Actually happens?
+    1. Summarize text
+    2. translate summary
+    3.return result
+
+    that's a chain.
+
+
+Memory :- Memory allows the AI System to remeber past interactions.
+_______
+        without memory:
+        every message is treated independently.
+        with memory:
+        The model can use previous context.
+
+
+
+Indexes :- Indexes allow us to connect external data to an llm.
+_________
+Llms only know what they were trained on.
+indexes help them use:
+ .PDFs
+ .Documents
+ .Databases
+ .Company data
+ .Websites
+
+
+ LLMS:
+  Don't know your company data
+  Don't know Private Documents
+  Don't know update in real-time
+
+
+so How do we solve it?
+-> we connect external Knowledge.
+   That System is Called Retrieval.
+
+
+Agents :- Agents are Ai Systems that can decide what action to take.
+_______
+       unlike normal chains:
+
+       chains-> follow fixed steps
+       Agents -> Decide the next step dynamically.
+
+
+  Normal LLM:
+   User-> Prompt -> response
+
+   but what if the test requires:
+     .searching the Websites
+     .doing calculations
+     .calling an api 
+     .using a Database
+
+    the llm alone can't do that
+    it need tools. right
+    so it is called agents.
+
+
+
+
+       
+
+
+
+
+
+
+
